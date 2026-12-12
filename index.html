@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NinjaParts – Ninja-Hindernisse im Preisvergleich</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="top"><a class="logo" href="#">NINJA<b>PARTS</b></a>
+<nav><a href="#shop">Hindernisse</a><a href="#kategorien">Kategorien</a><button id="wishBtn">♡ Merkliste <span id="wishN">0</span></button><button id="cartBtn">🛒 Sammlung <span id="cartN">0</span></button></nav></header>
+<section class="hero"><div><h1>BAUE DEINEN EIGENEN <em>NINJA-PARCOURS</em></h1>
+<p>Finde die besten Ninja-Hindernisse zum günstigsten Preis.</p>
+<form id="heroSearch"><input id="q" type="search" placeholder="Hindernis suchen, z. B. Ninja Rings …"><button>Hindernisse entdecken</button></form>
+<span class="badge">Budget-Limit: max. 75 € pro Hindernis</span></div></section>
+<section id="kategorien" class="wrap"><h2>Kategorien</h2><div id="cats" class="cats"></div></section>
+<section id="shop" class="wrap shop">
+<aside class="filters"><h3>Filter</h3>
+<label class="chk"><input type="checkbox" id="max75" checked> Nur unter 75 €</label>
+<label class="chk"><input type="checkbox" id="onlyVerified"> Nur mit geprüftem Preis</label>
+<label class="chk"><input type="checkbox" id="onlyAvail"> Nur verfügbar</label>
+<label>Preis von/bis (€)<div class="row"><input id="pmin" type="number" min="0" placeholder="0"><input id="pmax" type="number" min="0" placeholder="75"></div></label>
+<label>Kategorie<select id="cat"></select></label>
+<label>Anbieter<select id="shopSel"></select></label>
+<label>Sortierung<select id="sort"><option value="pop">Beliebtheit</option><option value="asc">Preis aufsteigend</option><option value="desc">Preis absteigend</option><option value="name">Name A–Z</option></select></label>
+<button id="reset" class="ghost">Zurücksetzen</button></aside>
+<div><div class="bar"><b id="count"></b></div><div id="grid" class="grid"></div></div></section>
+<section class="wrap" id="deals"><h2>Aktuelle Angebote</h2><p class="muted" id="dealsInfo"></p><div id="dealGrid" class="grid"></div></section>
+<footer>Verglichene Spezialshops: <a href="https://toroz.eu/de/shop/" target="_blank" rel="noopener">Toroz</a> · <a href="https://www.x-climb.de/ninja-sport" target="_blank" rel="noopener">x-climb</a> · <a href="https://shop.technische-systeme.eu/collections/ninja-sport-zubehoer" target="_blank" rel="noopener">Cali-Cube</a>. Preise mit Datum wurden am Shop gelesen; „Preis im Shop“ heißt: Produkt existiert, Preis nicht auslesbar. Gekauft wird beim jeweiligen Händler.</footer>
+<div id="modal" class="modal" hidden><div class="box"><button class="x" id="mx">×</button><div id="mbody"></div></div></div>
+<script src="products.js"></script><script src="script.js"></script></body></html>
